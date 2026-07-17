@@ -1,0 +1,5 @@
+signature,metric_col,source,n_samples,n_up,paired_t_p,stars
+Signature A,sigA,set-A,7,7,3e-06,***
+Signature B,sigB,set-B,7,6,0.035154,*
+Signature C,sigC,set-C,7,5,0.135049,ns
+Signature D,sigD,set-D,7,5,0.211433,ns
